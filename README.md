@@ -34,7 +34,7 @@
 
 ## 🎯 Overview
 
-**Ask Ora** is an intelligent video lecture Q&A system that combines automatic speech recognition, vector embeddings, and AI-powered language models to help students find answers within lecture videos instantly.
+**Lekta** is an intelligent video lecture Q&A system that combines automatic speech recognition, vector embeddings, and AI-powered language models to help students find answers within lecture videos instantly.
 
 ### Problem Statement
 Students waste time rewatching long lecture videos to find specific information. Traditional text search doesn't work on unstructured video content.
