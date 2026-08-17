@@ -1,4 +1,4 @@
-# 🎓 Ask Ora - Video Lecture Transcript Q&A Bot
+# 🎓Lekta- Video Lecture Transcript Q&A Bot
 
 <div align="center">
 
